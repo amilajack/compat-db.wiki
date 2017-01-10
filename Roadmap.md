@@ -1,0 +1,6 @@
+## Release 1.0.0
+* Leverage Microsoft API Catalog for list of API's
+* Configure assertions to run against SauceLabs
+
+## Release 2.0.0
+* IDEA: [Run w3c spec tests against browsers](https://github.com/w3c/web-platform-tests)
