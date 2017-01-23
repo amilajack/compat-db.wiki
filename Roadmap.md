@@ -3,4 +3,7 @@
 * Configure assertions to run against SauceLabs
 
 ## Release 2.0.0
+* IDEA: [Convert WEBIDL to JS](https://github.com/w3c/web-platform-tests) for type assertions
+
+## Release 3.0.0
 * IDEA: [Run w3c spec tests against browsers](https://github.com/w3c/web-platform-tests)
