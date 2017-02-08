@@ -11,5 +11,6 @@
 
 ```js
 let gpu = canvas.getContext("webgpu");
-// currently, compat-db/e-p-compat can't catch this. Using literals from WebIDL can possibly help us here
+// Currently, compat-db/e-p-compat can't catch this.
+// Using literals from WebIDL can possibly help us here
 ```
