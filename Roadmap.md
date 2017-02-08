@@ -1,8 +1,9 @@
 ## Release 1.0.0
-- [ ] Leverage Microsoft API Catalog for list of API's
-- [ ] Configure assertions to run against SauceLabs
+- [x] Leverage Microsoft API Catalog for list of API's
+- [x] Configure assertions to run against SauceLabs
 
 ## Release 2.0.0
+- [ ] Add support for checking vendor prefixed/flagged support
 - [ ] IDEA: [Convert WEBIDL to JS](https://github.com/w3c/web-platform-tests) for type assertions
 
 ## Release 3.0.0
