@@ -7,3 +7,9 @@
 
 ## Release 3.0.0
 * IDEA: [Run w3c spec tests against browsers](https://github.com/w3c/web-platform-tests)
+* Support for literal-based API's:
+
+```js
+let gpu = canvas.getContext("webgpu");
+// currently, compat-db/e-p-compat can't catch this. Using literals from WebIDL can possibly help us here
+```
