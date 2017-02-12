@@ -7,3 +7,6 @@
 
 4. Collect all the results from the database and format them into a usable manner. Split the temporary database into `all.json` (all the records of the temporary database), `css.json` (only the css records in the tmp database), and `js.json` (only the js records in the tmp database). These `json` files will be provided to the user along with an node API interface to them. Users can import whichever database they choose. Splitting the database into multiple `json` files allows faster traversal.
 
+## Architecture Diagram
+
+![compat-db architecture explaination](https://raw.githubusercontent.com/amilajack/compat-db/master/img/compat-db-architecture.jpg)
