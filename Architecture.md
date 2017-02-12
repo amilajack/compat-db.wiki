@@ -1,4 +1,4 @@
-## Simplified Overview
+## Overview
 1. Collect information about JS API's from data sources. One example is [Microsoft's API Catalogue](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/). These records include information, such as the names and prototype chains of each API. For more details, see [ProviderType.js](https://github.com/amilajack/compat-db/blob/master/src/providers/ProviderType.js)
 
 2. Use the records collected from step 1 and generate snippets of code to be run inside browsers. These generated tests will be ran against certain browsers in order to determine if an API is supported or not.
