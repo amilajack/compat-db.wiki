@@ -9,6 +9,7 @@
 ## Release 3.0.0
 - [ ] IDEA: [Run w3c spec tests against browsers](https://github.com/w3c/web-platform-tests)
 - [ ] Support for literal-based API's:
+- [ ] Support for HTML API's:
 
 ```js
 let gpu = canvas.getContext("webgpu");
