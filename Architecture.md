@@ -1,5 +1,5 @@
 ## Overview
-1. **Collect information about JS API's from multiple data sources** One example of a data source is [Microsoft's API Catalogue](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/). Providers collect data from data sources and return an array of records (`Array<RecordType>`). These records include information, such as the names and prototype chains of each API. The data source for these API's is stored in `src/providers/api-catalogue/microsoft-api-catalog-data.json`. (https://github.com/amilajack/compat-db/blob/master/src/providers/ProviderType.js)
+1. **Collect information about JS API's from multiple data sources** One example of a data source is [Microsoft's API Catalog](https://developer.microsoft.com/en-us/microsoft-edge/platform/catalog/). Providers collect data from data sources and return an array of records (`Array<RecordType>`). These records include information, such as the names and prototype chains of each API. The data source for these API's is stored in `src/providers/api-catalog/microsoft-api-catalog-data.json`. (https://github.com/amilajack/compat-db/blob/master/src/providers/ProviderType.js)
 
 2. Use the records collected from step 1 and generate snippets of code to be run inside browsers. These generated tests will be ran against certain browsers in order to determine if an API is supported or not.
 
