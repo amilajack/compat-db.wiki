@@ -1,4 +1,23 @@
 ## Overview
+Step 1. WebIDL for all web and ES APIs
+    * Generate eslint plugin required info ast node types
+    * Instance property/method or not
+    * Static property/method or not
+Step 2. Generate compatibility tests
+    * Tests will assert if the API is supported in the environment they run in
+    * Test runner
+Step 3. Run the generated tests
+    * “Binary search” algo
+    * Save results to database
+    * Publish compiled database to NPM
+Step 4. Use published database in eslint-plugin-compat
+    * Use generated API information to apply lint rules
+    * Use eslint plugin required info
+    * ast node types
+    * Instance property/method or not
+    * Static property/method or not
+
+## Components Overview
 
 1. Running `$ npm run build-compat` will run `compat-tests/setup.js` to create jobs. These jobs will determine the compatiblity of APIs in different browsers.  
    * These jobs are created by calling `src/providers/Providers.js`
