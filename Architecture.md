@@ -1,16 +1,19 @@
 ## Overview
-Step 1. WebIDL for all web and ES APIs
+
+The general steps compat-db uses to generate compatibility records:
+
+1. WebIDL for all web and ES APIs
     * Generate eslint plugin required info ast node types
     * Instance property/method or not
     * Static property/method or not
-Step 2. Generate compatibility tests
+2. Generate compatibility tests
     * Tests will assert if the API is supported in the environment they run in
     * Test runner
-Step 3. Run the generated tests
+3. Run the generated tests
     * “Binary search” algo
     * Save results to database
     * Publish compiled database to NPM
-Step 4. Use published database in eslint-plugin-compat
+4. Use published database in eslint-plugin-compat
     * Use generated API information to apply lint rules
     * Use eslint plugin required info
     * ast node types
