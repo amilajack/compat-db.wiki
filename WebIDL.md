@@ -1,1 +1,2 @@
 * [Finding WebIDL files](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Howto/Write_an_API_reference/Information_contained_in_a_WebIDL_file)
+* [WebIDL Parser](https://github.com/w3c/webidl2.js)
